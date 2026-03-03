@@ -1,0 +1,1236 @@
+"Phrase Key","Translated Value"
+exam,Examen
+marks,Notes
+grades,Évaluations
+promotion,Promotion
+accounting,Comptabilité
+student_fee_manager,Gestion des frais de scolarité
+expense_category,Catégorie de dépenses
+expense_manager,Gestion des dépenses
+back_office,Back-office
+library,Bibliothèque
+book_list_manager,Gestion de la liste des livres
+book_issue_report,Rapport des emprunts de livres
+session_manager,Gestion des sessions
+addon_manager,Gestion des modules complémentaires
+settings,Paramètres
+system_settings,Paramètres du système
+school_settings,Paramètres de l'école
+payment_settings,Paramètres de paiement
+language_settings,Paramètres de langue
+smtp_settings,Paramètres SMTP
+about,À propos
+language,Langue
+welcome,Bienvenue
+my_account,Mon compte
+support,Assistance
+logout,Déconnexion
+add_language,Ajouter une langue
+heads_up,Avertissement
+congratulations,Félicitations
+oh_snap,Une erreur est survenue
+are_you_sure,Êtes-vous sûr ?
+cancel,Annuler
+continue,Continuer
+protocol,Protocole
+host,Hôte
+port,Port
+username,Nom d'utilisateur
+password,Mot de passe
+update_smtp_settings,Mettre à jour les paramètres SMTP
+not_found,Introuvable
+about_this_application,À propos de cette application
+software_version,Version du logiciel
+check_update,Vérifier les mises à jour
+php_version,Version PHP
+curl_enable,CURL activé
+enabled,Activé
+purchase_code,Code d'achat
+purchase_code_status,Statut du code d'achat
+support_expiry_date,Date d'expiration de l'assistance
+customer_name,Nom du client
+get_customer_support,Obtenir une assistance
+customer_support,Service client
+overview,Aperçu
+students,Élèves
+total_number_of_student,Nombre total d'élèves
+total_number_of_teacher,Nombre total d'enseignants
+parents,Parents
+total_number_of_parent,Nombre total de parents
+staff,Personnel
+total_number_of_staff,Nombre total de membres du personnel
+todays_attendance,Présences du jour
+students_are_attending_today,Élèves présents aujourd'hui
+go_to_attendance,Aller aux présences
+recent_events,Événements récents
+accounts_of,Comptes de
+invoice_title,Titre de la facture
+total_amount,Montant total
+paid_amount,Montant payé
+status,Statut
+expense_of,Dépense de
+expense,Dépense
+amount,Montant
+student_list,Liste des élèves
+add_new_student,Ajouter un nouvel élève
+select_a_class,Sélectionner une classe
+select_section,Sélectionner une section
+filter,Filtrer
+no_data_found,Aucune donnée trouvée
+please_select_a_class_and_section,Veuillez sélectionner une classe et une section
+add_student,Ajouter un élève
+student_admission_form,Formulaire d'admission de l'élève
+single_student_admission,Admission d'un seul élève
+bulk_student_admission,Admission groupée d'élèves
+excel_upload,Téléchargement Excel
+email,E-mail
+select_a_parent,Sélectionner un parent
+section,Section
+birthday,Date de naissance
+gender,Sexe
+select_gender,Sélectionner le sexe
+male,Masculin
+female,Féminin
+others,Autre
+address,Adresse
+phone,Téléphone
+student_profile_image,Photo de profil de l'élève
+upload_an_image,Télécharger une image
+add_students,Ajouter des élèves
+techers,Enseignants
+teachers,Enseignants
+create_teacher,Créer un enseignant
+designation,Désignation
+options,Options
+assigned_permissions,Permissions attribuées
+permissions,Permissions
+update_teacher,Mettre à jour l'enseignant
+edit,Modifier
+delete,Supprimer
+assignment,Devoir
+attendance,Présence
+online_exam,Examen en ligne
+update_permissions,Mettre à jour les permissions
+no_permission_assigned_yet,Aucune permission attribuée pour le moment
+take_attendance,Prendre les présences
+select_a_month,Sélectionner un mois
+january,Janvier
+february,Février
+march,Mars
+april,Avril
+may,Mai
+june,Juin
+july,Juillet
+august,Août
+september,Septembre
+october,Octobre
+november,Novembre
+december,Décembre
+select_a_year,Sélectionner une année
+"please_select_in_all_fields_!","Veuillez remplir tous les champs !"
+attendance_report,Rapport de présence
+date,Date
+print,Imprimer
+manage_profile,Gérer le profil
+update_profile,Mettre à jour le profil
+profile_image,Image de profil
+change_password,Changer le mot de passe
+current_password,Mot de passe actuel
+new_password,Nouveau mot de passe
+confirm_password,Confirmer le mot de passe
+logged_out,Déconnecté
+login_successfull,Connexion réussie
+these_credentials_do_not_match_our_records.,Ces identifiants ne correspondent pas à nos enregistrements.
+login_successfully,Connexion réussie
+generic,Générique
+smtp_settings_updated_successfully,Paramètres SMTP mis à jour avec succès
+mail_sender,Expéditeur du courrier
+php_mailer,PHP Mailer
+generic_smtp,SMTP générique
+secure,Sécurisé
+set_from,Définir l'expéditeur
+show_error,Afficher l'erreur
+do_not_show_error,Ne pas afficher l'erreur
+show,Afficher
+do_not_show,Ne pas afficher
+error_will_be_shown_if_sending_mail_fails,L'erreur s'affichera en cas d'échec de l'envoi du mail
+school_name,Nom de l'école
+update_settings,Mettre à jour les paramètres
+access_denied,Accès refusé
+sorry_you_are_not_permitted_to_access_this_view,Désolé, vous n'êtes pas autorisé à accéder à cette vue
+admin_handles_it,L'administrateur s'en charge
+teacher_permissions,Permissions de l'enseignant
+assigned_permission_for_teacher,Permissions attribuées à l'enseignant
+select_a_section,Sélectionner une section
+permission_updated_successfully.,Permission mise à jour avec succès.
+show_student_list,Afficher la liste des élèves
+present_all,Tous présents
+absent_all,Tous absents
+present,Présent
+absent,Absent
+update_attendance,Mettre à jour les présences
+manage_marks,Gérer les notes
+select_a_exam,Sélectionner un examen
+select_subject,Sélectionner une matière
+mark_hass_been_updated_successfully,La note a été mise à jour avec succès
+required_mark_field,Le champ de la note est obligatoire
+student_name,Nom de l'élève
+mark,Note
+comment,Commentaire
+action,Action
+please_select_a_class,Veuillez sélectionner une classe
+create_syllabus,Créer un programme
+add_syllabus,Ajouter un programme
+tittle,Titre
+select_a_subject,Sélectionner une matière
+upload_syllabus,Télécharger le programme
+routine,Emploi du temps
+saturday,Samedi
+sunday,Dimanche
+monday,Lundi
+tuesday,Mardi
+wednesday,Mercredi
+thursday,Jeudi
+friday,Vendredi
+title,Titre
+download,Télécharger
+event_calendar,Calendrier des événements
+event_title,Titre de l'événement
+from,De
+to,À
+invoice,Facture
+student_fee_report,Rapport des frais de scolarité
+creation_date,Date de création
+show_invoice,Afficher la facture
+hello,Bonjour
+please_find_below_the_invoice,Veuillez trouver la facture ci-dessous
+invoice_no,Facture N°
+paid,Payé
+billing_details,Détails de facturation
+due_amount,Montant dû
+student_fee,Frais de scolarité
+created_at,Créé le
+select_a_student,Sélectionner un élève
+session,Session
+create_new_session,Créer une nouvelle session
+add_session,Ajouter une session
+active_session_,Session active
+select_a_session,Sélectionner une session
+activate,Activer
+session_title,Titre de la session
+deactive,Désactiver
+update_session,Mettre à jour la session
+active,Actif
+session_has_been_activated,La session a été activée
+code,Code
+photo,Photo
+add_single_invoice,Ajouter une facture unique
+add_mass_invoice,Ajouter des factures en masse
+update_invoice,Mettre à jour la facture
+select_student,Sélectionner un élève
+select_a_status,Sélectionner un statut
+unpaid,Impayé
+create_invoice,Créer une facture
+create_mass_invoice,Créer des factures en masse
+books,Livres
+book,Livre
+add_book,Ajouter un livre
+book_name,Nom du livre
+author,Auteur
+copies,Exemplaires
+available_copies,Exemplaires disponibles
+update_book,Mettre à jour le livre
+book_issue,Emprunt de livre
+books_issue,Emprunts de livres
+issue_book,Prêter un livre
+issues_book_list,Liste des livres prêtés
+issue_date,Date d'emprunt
+student_code,Code de l'élève
+returned,Retourné
+select_book,Sélectionner un livre
+save_book_issue_info,Enregistrer les informations d'emprunt
+please_fill_all_the_fields,Veuillez remplir tous les champs
+sign_in,Se connecter
+enter_your_email_address_and_password_to_access_account,Entrez votre e-mail et votre mot de passe pour accéder au compte
+forgot_your_password,Mot de passe oublié ?
+log_in,Se connecter
+back_to_login,Retour à la connexion
+sent_password_reset_link,Lien de réinitialisation envoyé
+invalid_your_email_or_password,E-mail ou mot de passe invalide
+password_updated_successfully,Mot de passe mis à jour avec succès
+a_mail_has_been_sent_to_your_email,Un mail a été envoyé à votre adresse
+invalid_email,E-mail invalide
+visit_website,Visiter le site web
+categories,Catégories
+add_new_category,Ajouter une nouvelle catégorie
+profile,Profil
+generate_csv_file,Générer un fichier CSV
+preview_csv_format,Aperçu du format CSV
+upload,Télécharger
+provide_teacher_name,Fournir le nom de l'enseignant
+provide_teacher_email,Fournir l'e-mail de l'enseignant
+provide_teacher_password,Fournir le mot de passe de l'enseignant
+provide_teacher_designation,Fournir la désignation de l'enseignant
+select_a_department,Sélectionner un département
+provide_a_department,Fournir un département
+phone_number,Numéro de téléphone
+provide_teacher_phone_number,Fournir le numéro de téléphone de l'enseignant
+select_a_gender,Sélectionner le sexe
+provide_teacher_gender,Fournir le sexe de l'enseignant
+blood_group,Groupe sanguin
+select_a_blood_group,Sélectionner un groupe sanguin
+provide_teacher_blood_group,Fournir le groupe sanguin de l'enseignant
+provide_teacher_address,Fournir l'adresse de l'enseignant
+create_parent,Créer un parent
+add_parent,Ajouter un parent
+parent_id,ID Parent
+update_parent,Mettre à jour le parent
+create_accountant,Créer un comptable
+add_accountant,Ajouter un comptable
+update_accountant,Mettre à jour le comptable
+provide_name,Fournir le nom
+provide_email,Fournir l'e-mail
+provide_password,Fournir le mot de passe
+provide_phone_number,Fournir le numéro de téléphone
+provide_gender,Fournir le sexe
+provide_blood_group,Fournir le groupe sanguin
+provide_address,Fournir l'adresse
+create_librarian,Créer un bibliothécaire
+add_librarian,Ajouter un bibliothécaire
+update_librarian,Mettre à jour le bibliothécaire
+create_routine,Créer un emploi du temps
+add_class_routine,Ajouter un emploi du temps
+assign_a_teacher,Attribuer un enseignant
+select_a_class_room,Sélectionner une salle de classe
+day,Jour
+select_a_day,Sélectionner un jour
+starting_hour,Heure de début
+starting_minute,Minute de début
+ending_hour,Heure de fin
+ending_minute,Minute de fin
+update_routine,Mettre à jour l'emploi du temps
+create_subject,Créer une matière
+add_subject,Ajouter une matière
+subject_name,Nom de la matière
+provide_subject_name,Fournir le nom de la matière
+create_class,Créer une classe
+add_class,Ajouter une classe
+sctions,Sections
+sections,Sections
+update_class,Mettre à jour la classe
+create_class_room,Créer une salle de classe
+add_class_room,Ajouter une salle de classe
+update_class_room,Mettre à jour la salle de classe
+create_department,Créer un département
+add_department,Ajouter un département
+update_department,Mettre à jour le département
+department_name,Nom du département
+provide_department_name,Fournir le nom du département
+add_new_event,Ajouter un nouvel événement
+update_event,Mettre à jour l'événement
+provide_title_name,Fournir le titre
+event_starting_date,Date de début de l'événement
+provide_starting_date,Fournir la date de début
+event_ending_date,Date de fin de l'événement
+provide_ending_date,Fournir la date de fin
+save_event,Enregistrer l'événement
+create_exam,Créer un examen
+add_exam,Ajouter un examen
+exam_name,Nom de l'examen
+starting_date,Date de début
+ending_date,Date de fin
+update_exam,Mettre à jour l'examen
+grade,Note/Niveau
+add_grade,Ajouter une note
+grade_point,Points de note
+mark_from,Note de
+mark_upto,Note jusqu'à
+update_grade,Mettre à jour la note
+create_grade,Créer une note
+student_promotion,Promotion des élèves
+current_session,Session actuelle
+session_from,De la session
+next_session,Session suivante
+session_to,Vers la session
+promoting_from,Promotion depuis
+promoting_to,Promotion vers
+manage_button,Bouton de gestion
+manage_promotion,Gérer la promotion
+please_make_sure_to_fill_all_the_necessary_fields,Veuillez vous assurer de remplir tous les champs nécessaires
+student_promoted_successfully,Élève promu avec succès
+an_error_occured,Une erreur est survenue
+promote_student,Promouvoir l'élève
+class_from,Depuis la classe
+image,Image
+prmoted,Promu
+not_promoted_yet,Pas encore promu
+enroll_to,Inscrire à
+add_expense_category,Ajouter une catégorie de dépenses
+update_expense_category,Mettre à jour la catégorie de dépenses
+add_new_expense,Ajouter une nouvelle dépense
+update_expense,Mettre à jour la dépense
+select_an_expense_category,Sélectionner une catégorie de dépenses
+create_expense,Créer une dépense
+provide_session_title,Fournir le titre de la session
+create_session,Créer une session
+manage_addons,Gérer les modules
+add_new_addon,Ajouter un nouveau module
+installed_addons,Modules installés
+system_name,Nom du système
+school_email,E-mail de l'école
+timezone,Fuseau horaire
+footer_text,Texte de bas de page
+footer_link,Lien de bas de page
+system_logo,Logo du système
+upload_logo,Télécharger le logo
+update_logo,Mettre à jour le logo
+system_currency,Devise du système
+select_system_currency,Sélectionner la devise du système
+currency_position,Position de la devise
+left,Gauche
+right,Droite
+left_with_a_space,Gauche avec un espace
+right_with_a_space,Droite avec un espace
+update_system_currency,Mettre à jour la devise du système
+paypal_settings,Paramètres PayPal
+yes,Oui
+no,Non
+paypal_currency,Devise PayPal
+select_paypal_currency,Sélectionner la devise PayPal
+mode,Mode
+sandbox,Bac à sable (Sandbox)
+production,Production
+"client_id_(sandbox)",ID Client (Sandbox)
+"client_id_(production)",ID Client (Production)
+update_paypal_settings,Mettre à jour les paramètres PayPal
+stripe_settings,Paramètres Stripe
+stripe_currency,Devise Stripe
+select_stripe_currency,Sélectionner la devise Stripe
+test_mode,Mode test
+on,Activé
+off,Désactivé
+test_secret_key,Clé secrète de test
+test_public_key,Clé publique de test
+live_secret_key,Clé secrète réelle
+live_public_key,Clé publique réelle
+update_stripe_settings,Mettre à jour les paramètres Stripe
+syllabus_added_successfully,Programme ajouté avec succès
+delete_syllabus,Supprimer le programme
+expense_category_name,Nom de la catégorie de dépenses
+save_expense_category,Enregistrer la catégorie de dépenses
+number_of_copy,Nombre d'exemplaires
+save_book_info,Enregistrer les informations du livre
+parent_info,Informations parentales
+parent_name,Nom du parent
+parent_email,E-mail du parent
+parent_phone_number,Téléphone du parent
+provide_exam_name,Fournir le nom de l'examen
+language_added_successfully,Langue ajoutée avec succès
+admin,Administrateur
+school_manager,Gestionnaire de l'école
+manage_schools,Gérer les écoles
+create_school,Créer une école
+add_school,Ajouter une école
+update_school,Mettre à jour l'école
+school_activated_successfully,École activée avec succès
+alumni,Anciens élèves
+manage_alumni,Gérer les anciens élèves
+add_new_alumni,Ajouter un ancien élève
+alumni_name,Nom de l'ancien élève
+provide_alumni_name,Fournir le nom de l'ancien élève
+provide_alumni_phone_number,Fournir le téléphone de l'ancien élève
+provide_a_session,Fournir une session
+add_alumni,Ajouter un ancien élève
+alumni_added_successfully,Ancien élève ajouté avec succès
+update_alumni,Mettre à jour l'ancien élève
+alumni_updated_successfully,Ancien élève mis à jour avec succès
+alumni_deleted_successfully,Ancien élève supprimé avec succès
+upload_alumni_photo,Télécharger la photo de l'ancien élève
+version,Version
+remove,Retirer
+upload_addons_zip_file,Télécharger le fichier ZIP des modules
+install_addon,Installer le module
+no_addon_found,Aucun module trouvé
+addon_installed_successfully,Module installé avec succès
+addon_is_deactivated_successfully,Module désactivé avec succès
+deactivated,Désactivé
+addon_is_activated_successfully,Module activé avec succès
+biometric_attendance,Présence biométrique
+send_exam_marks,Envoyer les notes d'examen
+sms_center,Centre SMS
+send_sms,Envoyer un SMS
+sms_settings,Paramètres SMS
+send_marks,Envoyer les notes
+select_receiver,Sélectionner le destinataire
+show_receivers,Afficher les destinataires
+list_of_receivers,Liste des destinataires
+marks_sender,Expéditeur des notes
+preview,Aperçu
+email_preview,Aperçu de l'e-mail
+instruction,Instruction
+before_sending_marks_to_the_receivers_please_make_sure_that_you_have_set_up_mail_settings_perfectly,Avant d'envoyer les notes aux destinataires, veuillez vous assurer que vous avez configuré parfaitement les paramètres de messagerie.
+you_can_set_mail_settings,Vous pouvez configurer les paramètres de messagerie
+here,ici
+please_select_the_fields,Veuillez sélectionner les champs
+import_biometric_attendance,Importer la présence biométrique
+biometric_attendance_data_preview,Aperçu des données de présence biométrique
+receiver,Destinataire
+marks_of,Notes de
+acquired_marks_are_below,Les notes acquises sont inférieures à
+obtained_marks,Notes obtenues
+mail_sent_successfully,E-mail envoyé avec succès
+admins,Administrateurs
+all_admins,Tous les administrateurs
+create_admin,Créer un administrateur
+admin_of,Administrateur de
+update_admin,Mettre à jour l'administrateur
+provide_admin_name,Fournir le nom de l'administrateur
+provide_admin_email,Fournir l'e-mail de l'administrateur
+provide_admin_password,Fournir le mot de passe de l'administrateur
+provide_admin_phone_number,Fournir le téléphone de l'administrateur
+select_a_school,Sélectionner une école
+provide_admin_gender,Fournir le sexe de l'administrateur
+provide_admin_blood_group,Fournir le groupe sanguin de l'administrateur
+provide_admin_address,Fournir l'adresse de l'administrateur
+of,de
+provide_school_name,Fournir le nom de l'école
+provide_school_address,Fournir l'adresse de l'école
+provide_school_phone_number,Fournir le téléphone de l'école
+school_added_successfully,École ajoutée avec succès
+edit_school,Modifier l'école
+school_updated_successfully,École mise à jour avec succès
+school_deleted_successfully,École supprimée avec succès
+sms_sender,Expéditeur SMS
+choose_sms_receiver,Choisir le destinataire SMS
+message,Message
+message_to_send,Message à envoyer
+write_down_your_message_within_160_characters,Rédigez votre message en 160 caractères maximum
+remaining_characters_is,Caractères restants :
+before_sending_sms_to_the_receivers_please_make_sure_that_you_have_set_up_sms_settings_perfectly,Avant d'envoyer des SMS, assurez-vous que les paramètres SMS sont parfaitement configurés.
+you_can_set_sms_settings,Vous pouvez configurer les paramètres SMS
+currently_activated,Actuellement activé
+please_select_a_receiver,Veuillez sélectionner un destinataire
+active_sms_gateway,Passerelle SMS active
+none,Aucune
+provide_twillio_sid,Fournir le SID Twilio
+token,Jeton (Token)
+provide_twillio_token,Fournir le jeton Twilio
+sender_phone_number,Numéro de téléphone de l'expéditeur
+provide_twillio_from,Fournir le numéro d'expéditeur Twilio
+update_sms_settings,Mettre à jour les paramètres SMS
+authentication_key,Clé d'authentification
+provide_msg91_authentication_key,Fournir la clé d'authentification MSG91
+sender_id,ID Expéditeur
+provide_msg91_sender_id,Fournir l'ID expéditeur MSG91
+route,Route
+provide_msg91_route,Fournir la route MSG91
+country_code,Code pays
+provide_msg91_country_code,Fournir le code pays MSG91
+check_all,Tout cocher
+choose_biometric_attendance_file,Choisir le fichier de présence biométrique
+upload_file,Télécharger le fichier
+file_uploaded_successfully,Fichier téléchargé avec succès
+select_a_date,Sélectionner une date
+discard,Ignorer
+import_attendance,Importer les présences
+generate_id_card,Générer la carte d'identité
+contact,Contact
+if_found,Si trouvé
+please_return_to,Veuillez retourner à
+activated_as_default_gateway,Activé comme passerelle par défaut
+sms_settings_updated,Paramètres SMS mis à jour
+addon_deleted_successfully,Module supprimé avec succès
+sms_sent,SMS envoyé
+biometric_attendance_imported_successfully,Présence biométrique importée avec succès
+receiver_can_not_be_empty,Le destinataire ne peut pas être vide
+events,Événements
+gallery,Galerie
+passing_session,Session de réussite
+select_a_passing_session,Sélectionner une session de réussite
+provide_a_passing_session,Fournir une session de réussite
+profession,Profession
+provide_alumni_profession,Fournir la profession de l'ancien élève
+provide_student_code,Fournir le code de l'élève
+visibility_on_website,Visibilité sur le site web
+no_need_to_show,Ne pas afficher
+upload_event_photo,Télécharger la photo de l'événement
+event_has_been_added_successfully,L'événement a été ajouté avec succès
+event_has_been_updated_successfully,L'événement a été mis à jour avec succès
+visibility,Visibilité
+not_visible,Invisible
+visible,Visible
+event_photo,Photo de l'événement
+event_has_been_deleted_successfully,L'événement a été supprimé avec succès
+add_new_gallery,Ajouter une nouvelle galerie
+gallery_title,Titre de la galerie
+description,Description
+provide_description,Fournir une description
+save_gallery,Enregistrer la galerie
+gallery_has_been_added_successfully,La galerie a été ajoutée avec succès
+add_photo,Ajouter une photo
+update_gallery,Mettre à jour la galerie
+gallery_has_been_deleted_successfully,La galerie a été supprimée avec succès
+gallery_has_been_updated_successfully,La galerie a été mise à jour avec succès
+upload_gallery_photo,Télécharger la photo de la galerie
+save_to_gallery,Enregistrer dans la galerie
+gallery_image_has_been_added_successfully,L'image a été ajoutée à la galerie avec succès
+no_image_found,Aucune image trouvée
+no_photos_found,Aucune photo trouvée
+more,Plus
+photos,Photos
+gallery_photo_deleted,Photo de la galerie supprimée
+photos_of,Photos de
+admin_has_been_updated_successfully,L'administrateur a été mis à jour avec succès
+home,Accueil
+noticeboard,Tableau d'affichage
+learn_more,En savoir plus
+select_school,Sélectionner l'école
+provide_a_small_about,Fournir une brève description
+facebook_profile_link,Lien du profil Facebook
+twitter_profile_link,Lien du profil Twitter
+linkedin_profile_link,Lien du profil LinkedIn
+teacher_added_successfully,Enseignant ajouté avec succès
+teacher_has_been_updated_successfully,L'enseignant a été mis à jour avec succès
+upload_image,Télécharger l'image
+about_us,À propos de nous
+upcomig_events,Événements à venir
+event_list,Liste des événements
+photo_gallery,Galerie photos
+albums,Albums
+our_latest_photo_galleries,Nos dernières galeries photos
+images,Images
+contact_us,Contactez-nous
+contact_info,Coordonnées
+fax,Fax
+contact_form,Formulaire de contact
+send_us_a_message,Envoyez-nous un message
+first_name,Prénom
+last_name,Nom
+your_email_address,Votre adresse e-mail
+your_phone_number,Votre numéro de téléphone
+location,Emplacement
+comments_or_questions,Commentaires ou questions
+submit,Envoyer
+"terms_&_conditions",Conditions générales
+terms_and_conditions,Conditions générales
+privacy_policy,Politique de confidentialité
+school_events,Événements scolaires
+upcoming_and_past_events,Événements à venir et passés
+alumni_event,Événement des anciens élèves
+alumni_gallery,Galerie des anciens élèves
+alumni_events,Événements des anciens élèves
+upcoming_and_past_alumni_events,Événements à venir et passés des anciens élèves
+alumni_photo_gallery,Galerie photo des anciens élèves
+alumni_albums,Albums des anciens élèves
+system_settings_updated_successfully,Paramètres du système mis à jour avec succès
+frontend_settings,Paramètres de l'interface publique
+website_settings,Paramètres du site web
+homepage_slider,Carrousel de la page d'accueil
+general_settings,Paramètres généraux
+website_title,Titre du site web
+homepage_note_title,Titre de la note de la page d'accueil
+homepage_note_description,Description de la note de la page d'accueil
+social_links,Liens sociaux
+copyright_text,Texte de copyright
+class_added_successfully,Classe ajoutée avec succès
+general_settings_updated,Paramètres généraux mis à jour
+header_logo,Logo d'en-tête
+upload_header_logo,Télécharger le logo d'en-tête
+footer_logo,Logo de bas de page
+upload_footer_logo,Télécharger le logo de bas de page
+event_deleted,Événement supprimé
+create_event,Créer un événement
+provide_date,Fournir la date
+inactive,Inactif
+event_added,Événement ajouté
+noticeboard_calendar,Calendrier du tableau d'affichage
+add_new_notice,Ajouter une nouvelle annonce
+notice_title,Titre de l'annonce
+notice,Annonce
+provide_notice_details,Fournir les détails de l'annonce
+notice_status,Statut de l'annonce
+upload_a_photo,Télécharger une photo
+save_notice,Enregistrer l'annonce
+upload_notice_photo,Télécharger la photo de l'annonce
+show_on_website,Afficher sur le site web
+do_not_need_to_show,Ne pas afficher
+notice_has_been_created,L'annonce a été créée
+edit_notice,Modifier l'annonce
+delte_this_notice,Supprimer cette annonce
+delete_this_notice,Supprimer cette annonce
+notice_has_been_deleted,L'annonce a été supprimée
+notice_has_been_updated,L'annonce a été mise à jour
+notices,Annonces
+follow_up_school_notices,Suivre les annonces de l'école
+notice_details,Détails de l'annonce
+back_to_noticeboard,Retour au tableau d'affichage
+show_this_teacher_on_website,Afficher cet enseignant sur le site web
+create_gallery,Créer une galerie
+cover_image,Image de couverture
+gallery_added,Galerie ajoutée
+gallery_updated,Galerie mise à jour
+gallery_deleted,Galerie supprimée
+about_us_settings,Paramètres "À propos"
+about_us_banner,Bannière "À propos"
+upload_about_us_banner,Télécharger la bannière "À propos"
+upload_about_us_image,Télécharger l'image "À propos"
+updated,Mis à jour
+privacy_policy_settings,Paramètres de la politique de confidentialité
+terms_and_conditions_settings,Paramètres des conditions générales
+homepage_slider_settings,Paramètres du carrousel d'accueil
+slider,Carrousel (Slider)
+slider_title_1,Titre carrousel 1
+description_1,Description 1
+slider_image_1,Image carrousel 1
+upload_slider_1,Télécharger le carrousel 1
+slider_title,Titre du carrousel
+slider_image,Image du carrousel
+upload_slider,Télécharger le carrousel
+regular_logo,Logo standard
+white_logo,Logo blanc
+light_logo,Logo clair
+favicon,Favicon
+upload_favicon,Télécharger le favicon
+small_logo,Petit logo
+upload_small_logo,Télécharger le petit logo
+logo_updated_successfully,Logo mis à jour avec succès
+login_successful,Connexion réussie
+user_not_found,Utilisateur introuvable
+password_reset_successful,Réinitialisation du mot de passe réussie
+exam_created_successfully,Examen créé avec succès
+admin_added_successfully,Administrateur ajouté avec succès
+attendance_updated_successfully,Présences mises à jour avec succès
+session_has_been_created_successfully,Session créée avec succès
+update_student_information,Mettre à jour les informations de l'élève
+student_update_form,Formulaire de mise à jour de l'élève
+grade_added_successfully,Note ajoutée avec succès
+no_subject_found,Aucune matière trouvée
+exam_deleted_successfully,Examen supprimé avec succès
+id,ID
+sorry_this_email_has_been_taken,Désolé, cet e-mail est déjà utilisé
+student_updated_successfully,Élève mis à jour avec succès
+profile_updated_successfully,Profil mis à jour avec succès
+librarian_added_successfully,Bibliothécaire ajouté avec succès
+class_name,Nom de la classe
+provide_class_name,Fournir le nom de la classe
+books_added_successfully,Livres ajoutés avec succès
+student_added_successfully,Élève ajouté avec succès
+provide_twilio_sid,Fournir le SID Twilio
+provide_twilio_token,Fournir le jeton Twilio
+provide_twilio_from,Fournir le numéro expéditeur Twilio
+parent_updated_successfully,Parent mis à jour avec succès
+pick_at_least_one_number_and_message_can_not_be_empty,Choisissez au moins un numéro et le message ne peut pas être vide
+phrase_updated,Phrase mise à jour
+please_make_sure_to_reload_the_browser,Veuillez vous assurer de recharger le navigateur
+students_added_successfully,Élèves ajoutés avec succès
+issued_book,Livre prêté
+return_this_issued_book,Retourner ce livre prêté
+delete_book_issue_info,Supprimer les informations d'emprunt
+address_not_found,Adresse introuvable
+syllabus_deleted_successfully,Programme supprimé avec succès
+school_settings_updated_successfully,Paramètres de l'école mis à jour avec succès
+class_routine_added_successfully,Emploi du temps ajouté avec succès
+expense_category_added_successfully,Catégorie de dépenses ajoutée avec succès
+expense_added_successfully,Dépense ajoutée avec succès
+invoice_added_successfully,Facture ajoutée avec succès
+paypal,PayPal
+stripe,Stripe
+invoice_updated_successfully,Facture mise à jour avec succès
+added_successfully,Ajouté avec succès
+pending,En attente
+update_book_issue_information,Mettre à jour les informations d'emprunt
+return_this_book,Retourner ce livre
+school_admin,Administrateur de l'école
+student_id,ID Élève
+update,Mettre à jour
+section_list_updated_successfully,Liste des sections mise à jour avec succès
+department_has_been_added_successfully,Département ajouté avec succès
+parent_added_successfully,Parent ajouté avec succès
+accountant_added_successfully,Comptable ajouté avec succès
+welcome_back,Bon retour parmi nous
+wrong_credential,Identifiants incorrects
+please_check_your_mail_inbox,Veuillez vérifier votre boîte de réception
+last_updated_at,Dernière mise à jour à
+no_found,Aucun trouvé
+time,Heure
+not_updated_yet,Pas encore mis à jour
+last_updated_date,Date de dernière mise à jour
+last_updated_time,Heure de dernière mise à jour
+this_events_will_be_appeared_at_website_events,Cet événement apparaîtra dans les événements du site web
+this_events_will_get_appeared_at_website_events,Cet événement apparaîtra dans les événements du site web
+this_events_will_get_appeared_at,Cet événement apparaîtra à
+website_events,Événements du site web
+frontend,Interface publique
+website,Site web
+user,Utilisateur
+backend,Interface d'administration
+panel_events,Événements du panneau
+print_invoice,Imprimer la facture
+all,Tout
+no_student_found,Aucun élève trouvé
+payment_date,Date de paiement
+export,Exporter
+all_class,Toutes les classes
+all_status,Tous les statuts
+exported_student_fees,Frais de scolarité exportés
+student_fees,Frais de scolarité
+export_pdf,Exporter en PDF
+credit_/_debit_card,Carte de crédit / débit
+pay,Payer
+export_report,Exporter le rapport
+amount_to_pay,Montant à payer
+make_payment,Effectuer le paiement
+payment_gateway,Passerelle de paiement
+payment,Paiement
+gateway,Passerelle
+order,Commande
+summary,Résumé
+total,Total
+pay_by_paypal,Payer par PayPal
+pay_by_stripe,Payer par Stripe
+1,1
+due,Dû
+file,Fichier
+product_update,Mise à jour du produit
+pay_by_payumoney,Payer par PayUMoney
+payment_informations,Informations de paiement
+please_log_in,Veuillez vous connecter
+please_log_in_to_view_the_payment_details,Veuillez vous connecter pour voir les détails du paiement
+close,Fermer
+payment_details,Détails du paiement
+activation,Activation
+merchant_key,Clé marchand
+merchant_salt,Sel marchand
+account_type,Type de compte
+original,Original
+save,Enregistrer
+different_payment_settings_for_each_school,Paramètres de paiement différents pour chaque école
+settings_updated_successfully,Paramètres mis à jour avec succès
+update_payment_settings,Mettre à jour les paramètres de paiement
+paypal_settings_updated_successfully,Paramètres PayPal mis à jour avec succès
+pay_by_paystack,Payer par Paystack
+paystack_settings,Paramètres Paystack
+paystack_currency,Devise Paystack
+select_paystack_currency,Sélectionner la devise Paystack
+paystack_public_key,Clé publique Paystack
+paystack_public_live_key,Clé publique réelle Paystack
+update_paystack_settings,Mettre à jour les paramètres Paystack
+paystack_settings_updated_successfully,Paramètres Paystack mis à jour avec succès
+video_courses,Cours vidéo
+all_courses,Tous les cours
+online_courses,Cours en ligne
+create_new_course,Créer un nouveau cours
+courses,Cours
+add_new_course,Ajouter un nouveau cours
+active_courses,Cours actifs
+pending_courses,Cours en attente
+course_list,Liste des cours
+classes,Classes
+instructor,Instructeur
+price,Prix
+free,Gratuit
+..,..
+category,Catégorie
+lesson_and_section,Leçon et section
+enrolled_student,Élève inscrit
+actions,Actions
+inactive_courses,Cours inactifs
+total_section,Total des sections
+total_lesson,Total des leçons
+total_enrolment,Total des inscriptions
+view_course_on_frontend,Voir le cours sur le site
+edit_this_course,Modifier ce cours
+section_and_lesson,Section et leçon
+inform_instructor,Informer l'instructeur
+mark_as_active,Marquer comme actif
+mark_as_pending,Marquer comme en attente
+inform_teacher,Informer l'enseignant
+mark_as_inactive,Marquer comme inactif
+course_data_deleted_successfully,Données du cours supprimées avec succès
+course_updated_successfully,Cours mis à jour avec succès
+course_data_updated_successfully,Données du cours mises à jour avec succès
+course_adding_form,Formulaire d'ajout de cours
+back_to_course_list,Retour à la liste des cours
+basic,Basique
+requirements,Prérequis
+outcomes,Résultats attendus
+pricing,Tarification
+media,Média
+seo,SEO
+finish,Terminer
+course_title,Titre du cours
+enter_course_title,Entrer le titre du cours
+short_description,Brève description
+select_a_category,Sélectionner une catégorie
+level,Niveau
+beginner,Débutant
+advanced,Avancé
+intermediate,Intermédiaire
+language_made_in,Langue du cours
+check_if_this_course_is_top_course,Cocher si c'est un cours vedette
+provide_requirements,Fournir les prérequis
+provide_outcomes,Fournir les résultats attendus
+check_if_this_is_a_free_course,Cocher s'il s'agit d'un cours gratuit
+course_price,Prix du cours
+enter_course_course_price,Entrer le prix du cours
+check_if_this_course_has_discount,Cocher si ce cours a une réduction
+discounted_price,Prix réduit
+this_course_has,Ce cours a
+discount,Réduction
+course_overview_provider,Fournisseur de l'aperçu du cours
+youtube,YouTube
+vimeo,Vimeo
+html5,HTML5
+course_overview_url,URL de l'aperçu du cours
+meta_keywords,Mots-clés méta
+meta_description,Description méta
+thank_you,Merci
+you_are_just_one_click_away,Vous n'êtes plus qu'à un clic
+select_a_teacher,Sélectionner un enseignant
+outcomes_desc,Description des résultats
+course_thumbnail,Vignette du cours
+please_fill_all_the_required_fields,Veuillez remplir tous les champs obligatoires
+course_added_successfully,Cours ajouté avec succès
+subject_has_been_added_successfully,Matière ajoutée avec succès
+update_subject,Mettre à jour la matière
+first_select_a_class,Sélectionner d'abord une classe
+data_not_found,Données non trouvées
+courses_edit,Modifier les cours
+courses_add,Ajouter des cours
+curriculum,Programme d'études
+add_new_section,Ajouter une nouvelle section
+add_section,Ajouter une section
+add_new_lesson,Ajouter une nouvelle leçon
+add_lesson,Ajouter une leçon
+add_new_quiz,Ajouter un nouveau quiz
+add_quiz,Ajouter un quiz
+sort_sections,Trier les sections
+provide_a_section_name,Fournir un nom de section
+lesson_type,Type de leçon
+select_type_of_lesson,Sélectionner le type de leçon
+video,Vidéo
+text_file,Fichier texte
+pdf_file,Fichier PDF
+document_file,Fichier document
+image_file,Fichier image
+lesson_provider,Fournisseur de la leçon
+for_web_application,Pour l'application web
+select_lesson_provider,Sélectionner le fournisseur de la leçon
+video_url,URL de la vidéo
+this_video_will_be_shown_on_web_application,Cette vidéo sera affichée sur l'application web
+analyzing_the_url,Analyse de l'URL
+invalid_url,URL invalide
+your_video_source_has_to_be_either_youtube_or_vimeo,Votre source vidéo doit être YouTube ou Vimeo
+duration,Durée
+thumbnail,Vignette
+the_image_size_should_be,La taille de l'image devrait être
+for_mobile_application,Pour l'application mobile
+only,uniquement
+type_video_is_acceptable_for_mobile_application,Le type vidéo est acceptable pour l'application mobile
+attachment,Pièce jointe
+upload_video_to,Télécharger la vidéo sur
+for_web_and_mobile_application,Pour le web et le mobile
+select_video_file,Sélectionner le fichier vidéo
+quiz_title,Titre du quiz
+sections_have_been_sorted,Les sections ont été triées
+sort_lessons,Trier les leçons
+sort_lesson,Trier la leçon
+update_section,Mettre à jour la section
+edit_section,Modifier la section
+delete_section,Supprimer la section
+section_has_been_added_successfully,La section a été ajoutée avec succès
+sort_lessons_of,Trier les leçons de
+update_sorting,Mettre à jour le tri
+lessons_have_been_sorted,Les leçons ont été triées
+please_create_a_section,Veuillez créer une section
+lesson_has_been_added_successfully,La leçon a été ajoutée avec succès
+update_lesson,Mettre à jour la leçon
+lesson,Leçon
+quiz_has_been_added_successfully,Le quiz a été ajouté avec succès
+manage_quiz_questions,Gérer les questions du quiz
+update_quiz_information,Mettre à jour les informations du quiz
+quiz,Quiz
+list_of_sections,Liste des sections
+section_has_been_updated_successfully,La section a été mise à jour avec succès
+section_has_been_deleted_successfully,La section a été supprimée avec succès
+class_deleted_successfully,Classe supprimée avec succès
+lesson_has_been_updated_successfully,La leçon a été mise à jour avec succès
+quiz_has_been_updated_successfully,Le quiz a été mis à jour avec succès
+questions_of,Questions de
+add_new_question,Ajouter une nouvelle question
+questions_have_been_sorted,Les questions ont été triées
+question_title,Titre de la question
+number_of_options,Nombre d'options
+question_has_been_added,La question a été ajoutée
+no_options_can_be_blank_and_there_has_to_be_atleast_one_answer,Aucune option ne peut être vide et il doit y avoir au moins une réponse
+option_,Option 
+update_quiz_question,Mettre à jour la question du quiz
+question_has_been_updated,La question a été mise à jour
+question_has_been_deleted,La question a été supprimée
+lesson_has_been_deleted_successfully,La leçon a été supprimée avec succès
+course_section_deleted_successfully,Section de cours supprimée avec succès
+lesson_deleted_successfully,Leçon supprimée avec succès
+quiz_questions_deleted_successfully,Questions du quiz supprimées avec succès
+view_on_frontend,Voir sur le site
+course_page,Page du cours
+note,Note
+course_content,Contenu du cours
+lessons,Leçons
+min,min
+play_course,Suivre le cours
+play_lesson,Lire la leçon
+number_of_questions,Nombre de questions
+get_started,Commencer
+question,Question
+submit_and_next,Envoyer et suivant
+check_result,Vérifier le résultat
+review_the_course_materials_to_expand_your_learning,Révisez le matériel de cours pour approfondir votre apprentissage
+you_got,Vous avez obtenu
+out_of,sur
+correct,Correct
+submitted_answers,Réponses soumises
+take_again,Recommencer
+no_section_found,Aucune section trouvée
+afsdf,afsdf
+video_url_is_not_supported,L'URL vidéo n'est pas prise en charge
+no_summary_found,Aucun résumé trouvé
+you_do_not_have_access_to_this_course,Vous n'avez pas accès à ce cours
+online_course,Cours en ligne
+continue_lesson,Continuer la leçon
+start_course,Démarrer le cours
+youtube_api_key,Clé API YouTube
+vimeo_api_key,Clé API Vimeo
+back_to_courses,Retour aux cours
+assignments,Devoirs
+create_assignment,Créer un devoir
+add_assignment,Ajouter un devoir
+provide_assignment_title,Fournir le titre du devoir
+deadline,Date limite
+assignment_added_successfully,Devoir ajouté avec succès
+edit_assignment,Modifier le devoir
+update_assignment,Mettre à jour le devoir
+assignment_updated_successfully,Devoir mis à jour avec succès
+publish_assignment,Publier le devoir
+the_assignment_has_been_published_successfully,Le devoir a été publié avec succès
+closed,Fermé
+assignment_status_updated_successfully,Statut du devoir mis à jour avec succès
+assignment_deleted_successfully,Devoir supprimé avec succès
+questions,Questions
+assignment_question,Question du devoir
+add_question,Ajouter une question
+create_question,Créer une question
+back_to_assignment,Retour au devoir
+provide_question_title,Fournir le titre de la question
+question_type,Type de question
+text,Texte
+question_added_successfully,Question ajoutée avec succès
+assignment_status_updated_is_not_successfully,Échec de la mise à jour du statut du devoir
+question_deleted_successfully,Question supprimée avec succès
+question_updated_successfully,Question mise à jour avec succès
+my_assignment,Mon devoir
+my_assignments,Mes devoirs
+course_preview,Aperçu du cours
+course_informations,Informations sur le cours
+course_information,Information sur le cours
+total_marks,Total des points
+expired,Expiré
+published,Publié
+open_assignment,Ouvrir le devoir
+open_the_assignment,Ouvrir le devoir
+open_answer_sheet,Ouvrir la feuille de réponses
+assignment_questions,Questions du devoir
+back_to_my_assignment,Retour à mes devoirs
+send_my_answer,Envoyer ma réponse
+be_aware_of_the_date,Attention à la date
+you_will_not_be_able_to_submit_assignments_after_the_due_date,Vous ne pourrez pas soumettre de devoirs après la date d'échéance
+save_my_answer,Enregistrer ma réponse
+submit_assignment,Soumettre le devoir
+uploading,Téléchargement en cours...
+done,Terminé
+saving,Enregistrement en cours...
+your_question_has_been_saved,Votre question a été enregistrée
+please_try_again_to_save_the_answer,Veuillez réessayer d'enregistrer la réponse
+choose_file,Choisir un fichier
+your_answer_is_blank,Votre réponse est vide
+first_write_your_answer,Veuillez d'abord écrire votre réponse
+first_choose_a_file,Veuillez d'abord choisir un fichier
+your_answer_has_been_saved,Votre réponse a été enregistrée
+max_file_upload_size,Taille maximale de fichier
+has_to_be_bigger_than,doit être supérieur à
+send_assignment_answers,Envoyer les réponses du devoir
+send_assignment,Envoyer le devoir
+download_previews_file,Télécharger le fichier précédent
+your_assignment_submitted_successfully,Votre devoir a été soumis avec succès
+submited,Soumis
+submitted,Soumis
+already_submitted,Déjà soumis
+your_assignment_submitted_deadline_is_over,La date limite de soumission de votre devoir est dépassée
+all_subject,Toutes les matières
+view_result,Voir le résultat
+result,Résultat
+all_teachers,Tous les enseignants
+expire,Expirer
+activated_assignment,Devoir activé
+expired_assignment,Devoir expiré
+results,Résultats
+assignment_result,Résultat du devoir
+assignment_results,Résultats des devoirs
+submitted_date,Date de soumission
+total_students,Total des élèves
+total_submitted,Total soumis
+total_questions,Total des questions
+total_answers,Total des réponses
+total_answered,Total répondu
+view_answer,Voir la réponse
+total_participant_students,Total des élèves participants
+publish,Publier
+all_classes,Toutes les classes
+all_sections,Toutes les sections
+pending_assignment,Devoir en attente
+published_assignments,Devoirs publiés
+draft_assignments,Brouillons de devoirs
+expired_assignments,Devoirs expirés
+submissions,Soumissions
+percentage_of_submission,Pourcentage de soumission
+student_submitted,Élève ayant soumis
+total_student,Total des élèves
+total__submitted,Total soumis
+submission_status,Statut de la soumission
+drafted,En brouillon
+mark_as_draft,Marquer comme brouillon
+view_answers,Voir les réponses
+answer_and_mark,Réponse et note
+answer,Réponse
+question_answers,Réponses aux questions
+save_marks,Enregistrer les notes
+save_obtained_mark,Enregistrer la note obtenue
+obtained_mark,Note obtenue
+enter_obtained_mark,Entrer la note obtenue
+something_is_wrong,Quelque chose s'est mal passé
+obtained_mark_provided_successfully,Note obtenue fournie avec succès
+please_enter_valid_mark,Veuillez entrer une note valide
+the_obtained_mark_is_higher_than_the_original_mark,La note obtenue est supérieure à la note maximale
+there_is_no_answer_to_this_question,Il n'y a pas de réponse à cette question
+drafted_assignment,Devoir en brouillon
+total_submited_answers,Total des réponses soumises
+student_details,Détails de l'élève
+there_is_no_answer,Il n'y a pas de réponse
+total_obtained_marks,Total des notes obtenues
+your_answers,Vos réponses
+back,Retour
+remark,Remarque
+update_remark,Mettre à jour la remarque
+remark_updated_successfully,Remarque mise à jour avec succès
+published_assignment,Devoir publié
+review,Révision
+class_room_name,Nom de la salle de classe
+provide_class_room_name,Fournir le nom de la salle de classe
+other_settings,Autres paramètres
+login_page_banner,Bannière de la page de connexion
+upload_banner,Télécharger la bannière
+other_settings_updated,Autres paramètres mis à jour
+recaptcha_settings,Paramètres reCAPTCHA
+update_recaptcha_settings,Mettre à jour les paramètres reCAPTCHA
+recaptcha_status,Statut reCAPTCHA
+recaptcha_sitekey,Clé de site reCAPTCHA
+recaptcha_secretkey,Clé secrète reCAPTCHA
+recaptcha_settings_updated,Paramètres reCAPTCHA mis à jour
+success,Succès
+lesson_and_quiz,Leçon et quiz
+edit_course,Modifier le cours
+course_editing_form,Formulaire de modification de cours
+update_class_routine,Mettre à jour l'emploi du temps
+update_book_info,Mettre à jour les infos du livre
+live_class,Cours en direct
+your_live_class,Votre cours en direct
+add_new,Ajouter
+live_class_settings,Paramètres des cours en direct
+your_live_classes,Vos cours en direct
+schedule,Programme/Horaire
+meeting_info,Informations sur la réunion
+meeting_id,ID de réunion
+meeting_password,Mot de passe de la réunion
+start_meeting,Démarrer la réunion
+send_mail_to_class_student,Envoyer un e-mail aux élèves de la classe
+notify_student,Notifier l'élève
+update_live_class,Mettre à jour le cours en direct
+provide_a_subject,Fournir un sujet
+provide_a_message,Fournir un message
+send_mail,Envoyer l'e-mail
+live_class_schedule,Horaire du cours en direct
+zoom_meeting_id,ID de réunion Zoom
+provide_zoom_meeting_id,Fournir l'ID de réunion Zoom
+zoom_meeting_password,Mot de passe de réunion Zoom
+provide_zoom_meeting_password,Fournir le mot de passe de réunion Zoom
+upload_attachment,Télécharger la pièce jointe
+topic,Sujet
+provide_topic,Fournir le sujet
+arrange_a_live_class,Organiser un cours en direct
+add_a_new_live_class,Ajouter un nouveau cours en direct
+you_can_upload_attachments,Vous pouvez télécharger des pièces jointes
+create_meeting,Créer la réunion
+zoom_api_key,Clé API Zoom
+zoom_secret_key,Clé secrète Zoom
+update_live_class_settings,Mettre à jour les paramètres des cours en direct
+how_to_get_zoom_api_key,Comment obtenir la clé API Zoom
+live_class_settings_updated_successfully,Paramètres de cours en direct mis à jour avec succès
+live_class_added_successfully,Cours en direct ajouté avec succès
+join,Rejoindre
+on_going,En cours
+do_you_want_to_leave_the_live_video_class,Voulez-vous quitter le cours vidéo en direct ?
+you_can_join_them_later_if_the_video_class_remains_ive,Vous pourrez les rejoindre plus tard si le cours vidéo reste actif.
+invoice_list,Liste des factures
+paystack_public_test_key,Clé publique de test Paystack
+paystack_secret_test_key,Clé secrète de test Paystack
+paystack_secret_live_key,Clé secrète réelle Paystack
+classroom_added_successfully,Salle de classe ajoutée avec succès
+exam_marks,Notes d'examen
+online_admission,Admission en ligne
+admission_info,Informations d'admission
+admission_form,Formulaire d'admission
+apply_for_admission,Demander l'admission
+account_info,Informations du compte
+student_ame,Nom de l'élève
+student_information,Informations de l'élève
+student_email,E-mail de l'élève
+optional,Optionnel
+date_of_birth,Date de naissance
+select_your_gender,Sélectionnez votre sexe
+select_your_blood_group,Sélectionnez votre groupe sanguin
+your_image,Votre photo
+educational_qualifications,Diplômes/Qualifications
+pdf,PDF
+parent_informations,Informations parentales
+name_of_parent,Nom du parent
+email_of_parent,E-mail du parent
+phone_number_of_parent,Téléphone du parent
+your_photo,Votre photo
+please_wait,Veuillez patienter
+attach_pdf_file_for_educational_qualification,Joindre un fichier PDF pour le diplôme
+this_student_email_already_exist,L'e-mail de cet élève existe déjà
+successfully_has_been_recoded_your_request,Votre demande a été enregistrée avec succès
+you_will_be_notified_by_email_address_about_this_request,Vous serez informé par e-mail concernant cette demande
+online_admissions,Admissions en ligne
+education_qualification,Diplôme
+approved,Approuvé
+admission_data_deleted_successfully,Données d'admission supprimées avec succès
+assign_class_and_section,Attribuer une classe et une section
+admission_request_has_been_updated,La demande d'admission a été mise à jour
+crypto,Crypto
+deactivate,Désactiver
+student_deleted_successfully,Élève supprimé avec succès
+status_has_been_updated,Le statut a été mis à jour
+product_updated_successfully,Produit mis à jour avec succès
+transport,Transport
+driver,Chauffeur
+vehicle,Véhicule
+assign_students,Attribuer des élèves
+drivers,Chauffeurs
+create_driver,Créer un chauffeur
+provide_driver_name,Fournir le nom du chauffeur
+provide_driver_email,Fournir l'e-mail du chauffeur
+provide_driver_password,Fournir le mot de passe du chauffeur
+provide_driver_phone_number,Fournir le numéro de téléphone du chauffeur
+provide_driver_gender,Fournir le sexe du chauffeur
+provide_driver_blood_group,Fournir le groupe sanguin du chauffeur
+provide_driver_address,Fournir l'adresse du chauffeur

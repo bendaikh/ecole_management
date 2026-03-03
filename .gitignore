@@ -1,0 +1,33 @@
+# Ignore directories with very long file paths
+application/third_party/twilio/
+
+# Ignore logs
+application/logs/*.php
+!application/logs/index.html
+
+# Ignore uploads (user data)
+uploads/users/
+uploads/schools/
+uploads/gallery/
+uploads/syllabus/
+uploads/assignments/
+
+# Ignore cache
+application/cache/*.php
+!application/cache/index.html
+
+# Keep the structure folders
+!uploads/
+!uploads/.htaccess
+
+# IDE/Editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Environment files (security)
+.env
+*.env.local
